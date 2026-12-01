@@ -1,0 +1,13 @@
+@'
+node_modules/
+**/node_modules/
+
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+id_rsa
+id_ed25519
+'@ | Set-Content .gitignore
