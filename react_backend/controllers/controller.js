@@ -15,7 +15,7 @@ export async function getUserById(req, res) {
   try {
     const user = await User.findById(req.params.id);
     if (!user) {
-      return res.status(404).json({ error: 'User not found' });
+      return res.status(404).json({ error: 'User not found and not created' });
     }
     res.status(200).json(user);
   } catch (error) {
