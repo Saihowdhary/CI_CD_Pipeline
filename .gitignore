@@ -1,0 +1,12 @@
+# Dependencies — installed via npm install, never committed
+node_modules/
+
+# Environment / secrets
+.env
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
