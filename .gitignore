@@ -1,8 +1,15 @@
 # Dependencies — installed via npm install, never committed
 node_modules/
+**/node_modules/
 
 # Environment / secrets
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
 
 # Build output
 dist/
